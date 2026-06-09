@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hemant Portfolio</title>
+    <link rel="stylesheet" href="./assets/css/style.css?v=9">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="container nav-container">
+        <a href="#home" class="logo">Hemant<span>Badgujar</span></a>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#about">About</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact" class="nav-btn-pro">Contact</a></li>
+        </ul>
+
+        <div class="menu-toggle" id="menuToggle">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+    </div>
+</nav>
+
+<section class="hero" id="home">
+    <div class="container hero-content">
+        <div class="hero-text fade-up">
+            <span class="hero-tag-pro">🚀 Welcome to my portfolio</span>
+            
+            <h1 class="hero-title" style="color: #0f172a;">
+                Hi, I'm <br><span style="color: var(--primary);">Hemant Badgujar</span>
+            </h1>
+            
+            <h2 class="hero-subtitle">
+                I am a <span id="typing" style="color: var(--primary); font-weight: 700;"></span>
+            </h2>
+            
+            <p class="hero-desc">
+                I am a passionate developer creating responsive, modern, and database-driven websites using HTML, CSS, JavaScript, PHP, and MySQL. Additionally, I am exploring the power of Python and Data Analytics.
+            </p>
+
+            <div class="hero-buttons" style="margin-bottom: 35px;">
+                <a href="#projects" class="btn btn-pro">View Projects</a>
+                <a href="#contact" class="btn btn-outline btn-pro" style="background: var(--card);">Hire Me</a>
+            </div>
+
+            <div class="hero-social-pro">
+                <a href="https://github.com/Hemant110822" target="_blank" class="social-github"><i class="fa-brands fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/hemantbadgujar" target="_blank" class="social-linkedin"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="https://www.instagram.com/the_hemant_badgujar_11?igsh=MWl4dW85cGdtZXIwdQ==" target="_blank" class="social-insta"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+        </div>
+
+        <div class="hero-image fade-up delay">
+            <div class="image-box floating image-box-pro" style="max-width: 550px; width: 100%;">
+                <img src="./uploads/projects/hero_avatar.png" alt="Hemant Badgujar | Web Developer" class="hero-img-main" style="width: 100%; height: 350px; object-fit: cover; object-position: center; border-radius: 20px;">
+                <div class="tech-badge">
+                    <i class="fa-solid fa-code"></i>
+                    <div class="badge-text">
+                        <span class="badge-label">Specialized in</span>
+                        <span class="badge-value">Full Stack Web</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="about section" id="about">
+    <div class="container">
+        <div class="section-header fade-up">
+            <p class="section-subtitle">Discover More</p>
+            <h2 class="section-title">About Me</h2>
+        </div>
+
+        <div class="about-content">
+            <div class="about-text-box fade-up">
+                <h3 style="font-size: 32px; line-height: 1.3; margin-bottom: 20px; color: var(--heading);">
+                    Building <span style="color: var(--primary);">Digital Experiences</span> & Data-Driven Solutions
+                </h3>
+                
+                <p style="font-size: 16px; color: var(--text); margin-bottom: 15px; line-height: 1.8;">
+                    Hello! I'm <strong>Hemant Badgujar</strong>, a passionate tech enthusiast from Dhule. Currently in my final year of BCA, I specialize in bridging the gap between elegant front-end designs and robust back-end architectures.
+                </p>
+                
+                <p style="font-size: 16px; color: var(--text); margin-bottom: 25px; line-height: 1.8;">
+                    I have hands-on experience developing dynamic platforms, including comprehensive tourism management systems and e-commerce websites. Beyond web development, I am actively expanding my expertise in Python and Data Analytics to build smarter, data-driven applications.
+                </p>
+
+                <div style="display: flex; gap: 20px; margin-bottom: 35px; flex-wrap: wrap;">
+                    <div style="flex: 1; background: var(--secondary); padding: 15px 20px; border-radius: 10px; border-left: 4px solid var(--primary);">
+                        <h4 style="color: var(--heading); font-size: 16px; margin-bottom: 5px;">Full Stack Development</h4>
+                        <p style="font-size: 13px; color: var(--text); line-height: 1.4; margin: 0;">PHP, MySQL, JavaScript, HTML5 & CSS3</p>
+                    </div>
+                    <div style="flex: 1; background: var(--secondary); padding: 15px 20px; border-radius: 10px; border-left: 4px solid #10b981;">
+                        <h4 style="color: var(--heading); font-size: 16px; margin-bottom: 5px;">Python & Data Analytics</h4>
+                        <p style="font-size: 13px; color: var(--text); line-height: 1.4; margin: 0;">Data Manipulation, Pandas & Visualization</p>
+                    </div>
+                </div>
+
+                <div class="about-action">
+                    <a href="assets/Hemant_CV1.pdf" target="_blank" class="btn-pro" style="padding: 12px 30px; border-radius: 30px; font-weight: 600; box-shadow: 0 4px 15px rgba(37,99,235,0.2);">
+                        <i class="fa-solid fa-download" style="margin-right: 8px;"></i> Download CV
+                    </a>
+                </div>
+            </div>
+
+            <div class="about-details fade-up delay">
+                <div style="background: var(--card); padding: 35px 30px; border-radius: 20px; box-shadow: 0 10px 40px rgba(0,0,0,0.06); border: 1px solid var(--border);">
+                    <ul class="details-list" style="margin: 0; padding: 0;">
+                        <li style="display: flex; align-items: center; padding: 16px 0; border-bottom: 1px solid var(--border);">
+                            <i class="fa-solid fa-user" style="color: #3b82f6; background: rgba(59, 130, 246, 0.1); width: 45px; height: 45px; display: flex; align-items: center; justify-content: center; border-radius: 12px; margin-right: 20px; font-size: 18px;"></i>
+                            <div>
+                                <strong style="display: block; color: var(--text); font-size: 13px; font-weight: 500; margin-bottom: 2px; width: auto;">Full Name</strong> 
+                                <span style="color: var(--heading); font-weight: 600; font-size: 15px;">Hemant Sunil Badgujar</span>
+                            </div>
+                        </li>
+                        
+                        <li style="display: flex; align-items: center; padding: 16px 0; border-bottom: 1px solid var(--border);">
+                            <i class="fa-solid fa-graduation-cap" style="color: #f59e0b; background: rgba(245, 158, 11, 0.1); width: 45px; height: 45px; display: flex; align-items: center; justify-content: center; border-radius: 12px; margin-right: 20px; font-size: 18px;"></i>
+                            <div>
+                                <strong style="display: block; color: var(--text); font-size: 13px; font-weight: 500; margin-bottom: 2px; width: auto;">Education</strong> 
+                                <span style="color: var(--heading); font-weight: 600; font-size: 15px;">BCA Final Year</span>
+                            </div>
+                        </li>
+
+                        <li style="display: flex; align-items: center; padding: 16px 0; border-bottom: 1px solid var(--border);">
+                            <i class="fa-solid fa-code" style="color: #8b5cf6; background: rgba(139, 92, 246, 0.1); width: 45px; height: 45px; display: flex; align-items: center; justify-content: center; border-radius: 12px; margin-right: 20px; font-size: 18px;"></i>
+                            <div>
+                                <strong style="display: block; color: var(--text); font-size: 13px; font-weight: 500; margin-bottom: 2px; width: auto;">Core Focus</strong> 
+                                <span style="color: var(--heading); font-weight: 600; font-size: 15px;">Web Dev & Data Analytics</span>
+                            </div>
+                        </li>
+
+                        <li style="display: flex; align-items: center; padding: 16px 0; border-bottom: 1px solid var(--border);">
+                            <i class="fa-solid fa-location-dot" style="color: #ef4444; background: rgba(239, 68, 68, 0.1); width: 45px; height: 45px; display: flex; align-items: center; justify-content: center; border-radius: 12px; margin-right: 20px; font-size: 18px;"></i>
+                            <div>
+                                <strong style="display: block; color: var(--text); font-size: 13px; font-weight: 500; margin-bottom: 2px; width: auto;">Location</strong> 
+                                <span style="color: var(--heading); font-weight: 600; font-size: 15px;">Dhule, Maharashtra, India</span>
+                            </div>
+                        </li>
+
+                        <li style="display: flex; align-items: center; padding: 16px 0;">
+                            <i class="fa-solid fa-envelope" style="color: #10b981; background: rgba(16, 185, 129, 0.1); width: 45px; height: 45px; display: flex; align-items: center; justify-content: center; border-radius: 12px; margin-right: 20px; font-size: 18px;"></i>
+                            <div>
+                                <strong style="display: block; color: var(--text); font-size: 13px; font-weight: 500; margin-bottom: 2px; width: auto;">Email Address</strong> 
+                                <span style="color: var(--heading); font-weight: 600; font-size: 15px;">hemantbadgujar2006@gmail.com</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="education section" id="education">
+    <div class="container">
+        <div class="section-header fade-up">
+            <p class="section-subtitle">My Academic Journey</p>
+            <h2 class="section-title">Education & Qualification</h2>
+        </div>
+
+        <div class="education-grid">
+            <div class="education-card fade-up">
+                <i class="fa-solid fa-school" style="display: block; text-align: center; font-size: 35px; color: #10b981; margin-bottom: 15px;"></i>
+                <h3 style="text-align: center; margin-bottom: 10px;">SSC (10th)</h3>
+                <p style="text-align: center; font-size: 14px; font-weight: 500; color: var(--text); margin-bottom: 20px; line-height: 1.4;">K.S.K NEW CITY HIGHSCHOOL, DHULE</p>
+                <div style="background: var(--secondary); padding: 15px 20px; border-radius: 10px; font-size: 14px;">
+                    <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; border-bottom: 1px solid var(--border); padding-bottom: 8px; margin-bottom: 8px;">
+                        <strong style="color: var(--heading); white-space: nowrap;">Board:</strong> 
+                        <span style="text-align: right;">SSC BOARD</span>
+                    </div>
+                    <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; border-bottom: 1px solid var(--border); padding-bottom: 8px; margin-bottom: 8px;">
+                        <strong style="color: var(--heading); white-space: nowrap;">Year:</strong> 
+                        <span style="text-align: right;">2021</span>
+                    </div>
+                    <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 10px;">
+                        <strong style="color: var(--heading); white-space: nowrap;">Percentage:</strong> 
+                        <span style="color: var(--primary); font-weight: 700; text-align: right;">73.60%</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="education-card fade-up delay-1">
+                <i class="fa-solid fa-building-columns" style="display: block; text-align: center; font-size: 35px; color: #3b82f6; margin-bottom: 15px;"></i>
+                <h3 style="text-align: center; margin-bottom: 10px;">HSC (12th)</h3>
+                <p style="text-align: center; font-size: 14px; font-weight: 500; color: var(--text); margin-bottom: 20px; line-height: 1.4;">D.M. BARI JUNIOR COLLEGE, DHULE</p>
+                <div style="background: var(--secondary); padding: 15px 20px; border-radius: 10px; font-size: 14px;">
+                    <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; border-bottom: 1px solid var(--border); padding-bottom: 8px; margin-bottom: 8px;">
+                        <strong style="color: var(--heading); white-space: nowrap;">Board:</strong> 
+                        <span style="text-align: right;">HSC BOARD</span>
+                    </div>
+                    <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; border-bottom: 1px solid var(--border); padding-bottom: 8px; margin-bottom: 8px;">
+                        <strong style="color: var(--heading); white-space: nowrap;">Year:</strong> 
+                        <span style="text-align: right;">2023</span>
+                    </div>
+                    <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 10px;">
+                        <strong style="color: var(--heading); white-space: nowrap;">Percentage:</strong> 
+                        <span style="color: var(--primary); font-weight: 700; text-align: right;">45.50%</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="education-card fade-up delay-2">
+                <i class="fa-solid fa-user-graduate" style="display: block; text-align: center; font-size: 35px; color: #f59e0b; margin-bottom: 15px;"></i>
+                <h3 style="text-align: center; margin-bottom: 10px;">Bachelor of Computer Applications (BCA)</h3>
+                <p style="text-align: center; font-size: 14px; font-weight: 500; color: var(--text); margin-bottom: 20px; line-height: 1.4;">SYSTEL INSTITUTE OF MANAGEMENT AND RESEARCH, DHULE</p>
+                <div style="background: var(--secondary); padding: 15px 20px; border-radius: 10px; font-size: 14px;">
+                    <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; border-bottom: 1px solid var(--border); padding-bottom: 8px; margin-bottom: 8px;">
+                        <strong style="color: var(--heading); white-space: nowrap;">Board:</strong> 
+                        <span style="text-align: right;">North Maharashtra University</span>
+                    </div>
+                    <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; border-bottom: 1px solid var(--border); padding-bottom: 8px; margin-bottom: 8px;">
+                        <strong style="color: var(--heading); white-space: nowrap;">Year:</strong> 
+                        <span style="text-align: right;">2023 - 2026</span>
+                    </div>
+                    <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 10px;">
+                        <strong style="color: var(--heading); white-space: nowrap;">Grade:</strong> 
+                        <span style="color: var(--primary); font-weight: 700; text-align: right;">8.50 CGPA</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="skills section" id="skills">
+    <div class="container">
+        <div class="section-header fade-up">
+            <p class="section-subtitle">What I Know</p>
+            <h2 class="section-title">My Skills</h2>
+        </div>
+
+        <div class="skills-grid">
+            <div class="skill-card fade-up"><i class="fa-brands fa-html5 icon-html"></i><h3>HTML5</h3><p>Semantic and structured webpage design.</p></div>
+            <div class="skill-card fade-up delay-1"><i class="fa-brands fa-css3-alt icon-css"></i><h3>CSS3</h3><p>Responsive layouts, animations, and modern UI styling.</p></div>
+            <div class="skill-card fade-up delay-2"><i class="fa-brands fa-js icon-js"></i><h3>JavaScript</h3><p>Interactive components and dynamic user experience.</p></div>
+            <div class="skill-card fade-up delay-3"><img src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Python-logo-notext.svg" alt="Python Logo" style="width: 50px; height: 50px; display: block; margin: 0 auto 15px auto;"><h3>Python</h3><p>Data manipulation, visualization, and script development.</p></div>
+            <div class="skill-card fade-up"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt="C Logo" style="width: 50px; height: 50px; display: block; margin: 0 auto 15px auto;"><h3>C Programming</h3><p>Logic building and foundational programming concepts.</p></div>
+            <div class="skill-card fade-up delay-1"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="C++ Logo" style="width: 50px; height: 50px; display: block; margin: 0 auto 15px auto;"><h3>C++</h3><p>Object-oriented programming and software development.</p></div>
+            <div class="skill-card fade-up delay-2"><i class="fa-brands fa-php icon-php"></i><h3>PHP</h3><p>Backend development and server-side functionality.</p></div>
+            <div class="skill-card fade-up delay-3"><i class="fa-solid fa-database icon-mysql"></i><h3>MySQL</h3><p>Database design, storage, and CRUD operations.</p></div>
+            <div class="skill-card fade-up"><i class="fa-solid fa-mobile-screen-button icon-responsive"></i><h3>Responsive Design</h3><p>Mobile-friendly and adaptable website layouts.</p></div>
+            <div class="skill-card fade-up delay-1"><i class="fa-solid fa-magnifying-glass-chart icon-analytics"></i><h3>Data Analytics</h3><p>Insight extraction and data-driven decision-making.</p></div>
+            <div class="skill-card fade-up delay-2"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git Logo" style="width: 50px; height: 50px; display: block; margin: 0 auto 15px auto;"><h3>Git & GitHub</h3><p>Version control, source code management, and collaboration.</p></div>
+        </div>
+    </div>
+</section>
+
+<section class="projects section" id="projects">
+    <div class="container">
+        <div class="section-header fade-up">
+            <p class="section-subtitle">My Work</p>
+            <h2 class="section-title">Featured Projects</h2>
+        </div>
+
+        <div class="projects-grid">
+            <div class="project-card-pro fade-up">
+                <div class="project-img-pro">
+                    <img src="./uploads/projects/travel-adventure.jpg" alt="Project Image">
+                </div>
+                <div class="project-content-pro">
+                    <h3 class="project-title-pro">Tourism Management System</h3>
+                    <p class="project-desc-pro">A comprehensive dynamic platform for booking travel packages with an integrated admin panel for easy management.</p>
+                    <div class="project-tech-tags">
+                        <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>PHP</span><span>MySQL</span>
+                    </div>
+                    <div class="project-links-pro">
+                        <!-- <a href="#" target="_blank" class="btn-sm-pro btn-outline-pro"><i class="fa-brands fa-github"></i> Code</a>
+                        <a href="#" target="_blank" class="btn-sm-pro btn-solid-pro"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live</a> -->
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card-pro fade-up delay-2">
+                <div class="project-img-pro">
+                    <img src="./uploads/projects/amazon.webp" alt="Project Image">
+                </div>
+                <div class="project-content-pro">
+                    <h3 class="project-title-pro">Amazon Clone</h3>
+                    <p class="project-desc-pro">A fully responsive shopping website with add-to-cart functionality and a professional checkout interface.</p>
+                    <div class="project-tech-tags">
+                        <span>HTML5</span><span>CSS</span><span>JavaScript</span>
+                    </div>
+                    <div class="project-links-pro">
+                        <!-- <a href="#" target="_blank" class="btn-sm-pro btn-outline-pro"><i class="fa-brands fa-github"></i> Code</a>
+                        <a href="#" target="_blank" class="btn-sm-pro btn-solid-pro"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live</a> -->
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card-pro fade-up delay-1">
+                <div class="project-img-pro">
+                    <img src="./uploads/projects/gym.jpg" alt="Project Image">
+                </div>
+                <div class="project-content-pro">
+                    <h3 class="project-title-pro">Gym-Management System</h3>
+                    <p class="project-desc-pro">A modern, responsive landing page for a fitness center featuring tailored layouts and engaging visual elements.</p>
+                    <div class="project-tech-tags">
+                        <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>PHP</span><span>MySQL</span>
+                    </div>
+                    <div class="project-links-pro">
+                        <!-- <a href="#" target="_blank" class="btn-sm-pro btn-outline-pro"><i class="fa-brands fa-github"></i> Code</a>
+                        <a href="#" target="_blank" class="btn-sm-pro btn-solid-pro"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live</a> -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="services section" id="services">
+    <div class="container">
+        <div class="section-header fade-up">
+            <p class="section-subtitle">What I Offer</p>
+            <h2 class="section-title">My Services</h2>
+        </div>
+
+        <div class="services-grid">
+            <div class="service-card-pro fade-up">
+                <div class="service-icon-pro" style="color: #0ea5e9; background: rgba(14, 165, 233, 0.1);"><i class="fa-solid fa-laptop-code"></i></div>
+                <h3 class="service-title-pro">Frontend Design</h3>
+                <p class="service-desc-pro">I design engaging, responsive, and user-friendly interfaces using HTML, CSS, and JavaScript. My focus is on delivering smooth digital experiences across all devices.</p>
+            </div>
+            <div class="service-card-pro fade-up delay-1">
+                <div class="service-icon-pro" style="color: #8b5cf6; background: rgba(139, 92, 246, 0.1);"><i class="fa-solid fa-code"></i></div>
+                <h3 class="service-title-pro">Backend Development</h3>
+                <p class="service-desc-pro">I build robust and secure server-side applications using PHP and MySQL. I ensure efficient data management, logical structuring, and smooth functionality behind the scenes.</p>
+            </div>
+            <div class="service-card-pro fade-up delay-2">
+                <div class="service-icon-pro" style="color: #f59e0b; background: rgba(245, 158, 11, 0.1);"><i class="fa-solid fa-layer-group"></i></div>
+                <h3 class="service-title-pro">Full Website Setup</h3>
+                <p class="service-desc-pro">I provide end-to-end full-stack development, taking your idea from a basic mockup to a fully functional, database-driven web application tailored to your specific needs.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="contact section" id="contact">
+    <div class="container">
+        <div class="section-header fade-up">
+            <p class="section-subtitle">Get In Touch</p>
+            <h2 class="section-title">Contact Me</h2>
+        </div>
+
+        <div class="contact-wrapper-pro">
+            <div class="contact-info-pro fade-up">
+                <div class="contact-info-header">
+                    <h3>Let's Work Together 🤝</h3>
+                    <p>I am currently available for freelance projects, internships, and entry-level web development opportunities.</p>
+                    <p>Whether you need a dynamic database-driven application, a responsive modern frontend, or just want to collaborate on an innovative tech idea, my inbox is always open!</p>
+                </div>
+                <div class="contact-details-pro">
+                    <div class="contact-item-pro">
+                        <div class="icon-box-pro email-icon"><i class="fa-solid fa-envelope"></i></div>
+                        <div class="info-text-pro"><span>Email Me</span><a href="mailto:hemantbadgujar2006@gmail.com">hemantbadgujar2006@gmail.com</a></div>
+                    </div>
+                    <div class="contact-item-pro">
+                        <div class="icon-box-pro phone-icon"><i class="fa-solid fa-phone"></i></div>
+                        <div class="info-text-pro"><span>Call Me</span><a href="tel:+919405498094">+91 94054 98094</a></div>
+                    </div>
+                    <div class="contact-item-pro">
+                        <div class="icon-box-pro location-icon"><i class="fa-solid fa-location-dot"></i></div>
+                        <div class="info-text-pro"><span>Location</span><p>Dhule, Maharashtra, India</p></div>
+                    </div>
+                </div>
+            </div>
+
+            <form action="contact-submit.php" method="POST" class="contact-form-pro fade-up delay">
+                <h3 class="form-title">Send a Message 🚀</h3>
+                <div class="input-row-pro">
+                    <div class="form-group-pro"><input type="text" name="name" class="form-control-pro" placeholder="Your Name" required></div>
+                    <div class="form-group-pro"><input type="email" name="email" class="form-control-pro" placeholder="Your Email" required></div>
+                </div>
+                <div class="form-group-pro"><input type="text" name="subject" class="form-control-pro" placeholder="Subject" required></div>
+                <div class="form-group-pro"><textarea name="message" rows="5" class="form-control-pro" placeholder="Write your message here..." required></textarea></div>
+                <button type="submit" class="btn btn-pro submit-btn-pro">Send Message <i class="fa-solid fa-paper-plane" style="margin-left: 8px;"></i></button>
+            </form>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="container">
+        <p>&copy; 2026 Hemant Badgujar. All Rights Reserved.</p>
+    </div>
+</footer>
+
+<script src="./assets/js/script.js?v=4"></script>
+</body>
+</html>
